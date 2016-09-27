@@ -6,15 +6,17 @@
         }
     },
     "manifest_version": 2,
-    "name": "The Fastest Window Resizer",
-    "version": "0.1",
+    "name": "Simple Window Resizer",
+    "version": "0.2",
     
-    "description": "Quickly resets window position and dimensions, optionally leaving a configurable (TBD) free space aside",
+    "description": "Quickly resets window position and dimensions, optionally leaving a configurable free space aside.",
     
     "icons": {
-        "48": "icon.png"
+        "32": "icon_32.png",
+        "48": "icon_48.png"
     },
     "permissions": [
+        "storage"
     ],
     "background": {
         "scripts": ["background.js"]
@@ -24,5 +26,8 @@
             "32": "icon.png"
         },
         "default_title": "Resize!"
-    }    
-}
+    },
+    "options_ui": {
+        "page": "options.html"
+    }
+ }
