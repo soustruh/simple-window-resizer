@@ -1,0 +1,28 @@
+{
+    "applications": {
+        "gecko": {
+            "id": "window.resizer@soustruh.info",
+            "strict_min_version": "48.0"
+        }
+    },
+    "manifest_version": 2,
+    "name": "The Fastest Window Resizer",
+    "version": "0.1",
+    
+    "description": "Quickly resets window position and dimensions, optionally leaving a configurable (TBD) free space aside",
+    
+    "icons": {
+        "48": "icon.png"
+    },
+    "permissions": [
+    ],
+    "background": {
+        "scripts": ["background.js"]
+    },
+    "browser_action": {
+        "default_icon": {
+            "32": "icon.png"
+        },
+        "default_title": "Resize!"
+    }    
+}
