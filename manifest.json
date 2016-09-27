@@ -9,7 +9,7 @@
     "name": "Simple Window Resizer",
     "version": "1.0",
     
-    "description": "Quickly moves your Firefox window to the top left corner of the screen, resizes it to maximum available height and width and leaves a configurable free space aside.",
+    "description": "Quickly moves your window to top left corner, resizes it to maximum height and width and leaves a configurable free space aside.",
     
     "icons": {
         "32": "icon_32.png",
