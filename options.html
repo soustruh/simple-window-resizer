@@ -6,11 +6,28 @@
     </head>
     
     <body>
+        <h1>Set the position of your browser window:</h1>
         <form>
-            <label for="right">Leave</label> <input type="number" id="right" min=0> <label for="right">px on the right</label> 
+            <table border="0">
+                <tr>
+                    <td></td>
+                    <td><input type="number" id="above" min=0 placeholder="Top"> <label for="above">px</label></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><input type="number" id="left" min=0 placeholder="Left"> <label for="left">px</label></td>
+                    <td></td>
+                    <td><input type="number" id="right" min=0 placeholder="Right"> <label for="right">px</label></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="number" id="below" min=0 placeholder="Bottom"> <label for="below">px</label></td>
+                    <td></td>
+                </tr>
+            </table>
         </form>
         <p id="saved">✔ Saved</p>
-        <p id="invalid">✘ Invalid value</p>
+        <p id="invalid">✘ Invalid window size or position</p>
         <script src="options.js"></script>
     </body>
 </html>
