@@ -7,7 +7,7 @@ function saveOptions(e) {
     width = screen.width - left - right
     height = screen.height - above - below
 
-    if (above >= 0 && left >= 0 && right >= 0 && below >= 0 && width >= 640 && height >= 480) {
+    if (width >= 640 && height >= 480) {
         chrome.storage.local.set({
             above: above,
             left: left,
