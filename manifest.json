@@ -7,9 +7,10 @@
     },
     "manifest_version": 2,
     "name": "Simple Window Resizer",
-    "version": "1.1",
+    "version": "1.2",
     
-    "description": "Quickly moves your window to a specified position and resizes it as you wish.",
+    "default_locale": "en",
+    "description": "__MSG_extensionDescription__",
     
     "icons": {
         "32": "icon_32.png",
