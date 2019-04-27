@@ -8,7 +8,7 @@ chrome.browserAction.onClicked.addListener(function() {
         width = screen.width - left - right
         height = screen.height - above - below
 
-        if (width >= 640 && height >= 480) {
+        if (width >= 300 && height >= 300) {
             chrome.windows.update(
                 chrome.windows.WINDOW_ID_CURRENT,
                 {
