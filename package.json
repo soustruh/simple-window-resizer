@@ -1,0 +1,14 @@
+{
+    "name": "simple-window-resizer",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "prepare": "git config core.hooksPath .githooks",
+        "format": "prettier --write .",
+        "check": "prettier --check ."
+    },
+    "devDependencies": {
+        "prettier": "3.9.9",
+        "web-ext": "10.8.0"
+    }
+}

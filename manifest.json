@@ -16,9 +16,7 @@
         "32": "icon_32.png",
         "48": "icon_48.png"
     },
-    "permissions": [
-        "storage"
-    ],
+    "permissions": ["storage"],
     "background": {
         "scripts": ["background.js"]
     },
@@ -63,4 +61,4 @@
     "options_ui": {
         "page": "options.html"
     }
- }
+}
