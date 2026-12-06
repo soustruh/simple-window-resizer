@@ -5,7 +5,10 @@
     "scripts": {
         "prepare": "git config core.hooksPath .githooks",
         "format": "prettier --write .",
-        "check": "prettier --check ."
+        "check": "prettier --check .",
+        "build": "node scripts/build.js",
+        "lint": "npm run build && web-ext lint --source-dir dist/firefox",
+        "sign": "npm run build && web-ext sign --source-dir dist/firefox --channel listed"
     },
     "devDependencies": {
         "prettier": "3.9.9",
