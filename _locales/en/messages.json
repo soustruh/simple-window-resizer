@@ -22,9 +22,5 @@
     "preset5": {
         "message": "Preset 5",
         "description": "Name of the preset."
-    },
-    "errorSavingPreset": {
-        "message": "Error saving preset",
-        "description": "Error while saving preset."
     }
 }

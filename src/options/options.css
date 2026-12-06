@@ -1,22 +1,112 @@
-* {
-    color: #333;
-    font-family: "Segoe UI", sans-serif;
-    font-size: 15px;
-    outline: 0 !important;
-    text-shadow: 0px 1px 1px rgb(254, 255, 254);
+:root {
+    --muted: GrayText;
+    --error: #d70022;
+    --border: color-mix(in srgb, CanvasText 16%, Canvas);
+    --hover: color-mix(in srgb, CanvasText 8%, Canvas);
+    color-scheme: light dark;
 }
 
-#saved {
-    display: none;
-    color: #0c0;
+body {
+    max-width: 48em;
+    margin: 0 auto;
+    padding: 1.5em;
+    font: message-box;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
-#invalid {
-    display: none;
-    color: #c00;
+h2 {
+    margin: 0 0 0.25em;
+    font-size: inherit;
+    font-weight: 600;
 }
 
-input[type="number"] {
-    width: 4em;
+p {
+    margin: 0 0 1em;
+    color: var(--muted);
+}
+
+ul {
+    display: grid;
+    grid-template-columns: 1fr repeat(4, 4em) auto auto;
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 0;
+    background: Canvas;
+    column-gap: 0.5em;
+    list-style: none;
+}
+
+li {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    padding: 0.5em 1em;
+    align-items: center;
+    row-gap: 0.5em;
+}
+
+li + li {
+    border-top: 1px solid var(--border);
+}
+
+#labels {
+    color: var(--muted);
     text-align: center;
+    text-transform: capitalize;
+}
+
+strong {
+    font-weight: 600;
+}
+
+kbd {
+    margin-left: 0.25em;
+    color: var(--muted);
+    font: inherit;
+}
+
+input,
+select,
+button {
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: 2em;
+    padding: 0.25em 1em;
+    background: Canvas;
+    color: CanvasText;
+    font: inherit;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.25em;
+    appearance: textfield;
+    text-align: center;
+}
+
+input::-webkit-inner-spin-button {
+    appearance: none;
+}
+
+select,
+button {
+    cursor: pointer;
+}
+
+select:hover,
+button:hover {
+    background: var(--hover);
+}
+
+.error {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--error);
+}
+
+.error:empty {
+    display: none;
 }

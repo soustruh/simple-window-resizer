@@ -19,9 +19,10 @@ async function applyPreset(preset) {
         return;
     }
 
+    // Presets saved before version 2.1 store distances from the screen edges.
     const screenSize = await getScreenSize();
-    const width = screenSize.width - size.left - size.right;
-    const height = screenSize.height - size.top - size.bottom;
+    const width = size.width ?? screenSize.width - size.left - size.right;
+    const height = size.height ?? screenSize.height - size.top - size.bottom;
     if (width < minimumSize || height < minimumSize) {
         console.error(`Simple Window Resizer: ${preset} makes the window too small`);
         return;
