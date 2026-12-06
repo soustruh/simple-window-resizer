@@ -23,10 +23,6 @@
         "message": "Preset 5",
         "description": "Name of the preset."
     },
-    "undefinedSize": {
-        "message": "Undefined window size.",
-        "description": "Error message shown up when user picks an undefined preset size using keyboard shortcut."
-    },
     "errorSavingPreset": {
         "message": "Error saving preset",
         "description": "Error while saving preset."
