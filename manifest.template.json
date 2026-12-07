@@ -1,8 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Simple Window Resizer",
-    "default_locale": "en",
-    "description": "__MSG_extensionDescription__",
+    "description": "Move and resize the browser window to a preset position with one click",
     "icons": {
         "48": "icons/icon.svg",
         "96": "icons/icon.svg"
@@ -20,31 +19,31 @@
             "suggested_key": {
                 "default": "Alt+1"
             },
-            "description": "__MSG_preset1__"
+            "description": "Apply preset 1"
         },
         "preset2": {
             "suggested_key": {
                 "default": "Alt+2"
             },
-            "description": "__MSG_preset2__"
+            "description": "Apply preset 2"
         },
         "preset3": {
             "suggested_key": {
                 "default": "Alt+3"
             },
-            "description": "__MSG_preset3__"
+            "description": "Apply preset 3"
         },
         "preset4": {
             "suggested_key": {
                 "default": "Alt+4"
             },
-            "description": "__MSG_preset4__"
+            "description": "Apply preset 4"
         },
         "preset5": {
             "suggested_key": {
                 "default": "Alt+5"
             },
-            "description": "__MSG_preset5__"
+            "description": "Apply preset 5"
         }
     },
     "options_ui": {

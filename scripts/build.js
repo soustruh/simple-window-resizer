@@ -6,7 +6,7 @@ const versionPattern = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
 const distDir = "dist";
 const firefoxDir = `${distDir}/firefox`;
 const chromeDir = `${distDir}/chrome`;
-const packagedDirs = ["src", "icons", "_locales"];
+const packagedDirs = ["src", "icons"];
 const manifestTemplate = "manifest.template.json";
 const chromeIcons = {
     16: "icons/icon-16.png",

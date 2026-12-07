@@ -24,7 +24,7 @@ Firefox keeps the whole window inside the screen work area, including the invisi
 1. Build & Try 📦
 
     ```
-    npm run build      # manifest.template.json + src/ + icons/ + _locales/ → dist/firefox and dist/chrome (both Manifest V3), with version 0.0.0
+    npm run build      # manifest.template.json + src/ + icons/ → dist/firefox and dist/chrome (both Manifest V3), with version 0.0.0
     npm run pack       # builds dist/ and packs dist/chrome into dist/chrome.zip for the Chrome Web Store
     ```
 
