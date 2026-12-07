@@ -17,31 +17,31 @@
     "commands": {
         "preset1": {
             "suggested_key": {
-                "default": "Alt+1"
+                "default": "Alt+Shift+1"
             },
             "description": "Apply preset 1"
         },
         "preset2": {
             "suggested_key": {
-                "default": "Alt+2"
+                "default": "Alt+Shift+2"
             },
             "description": "Apply preset 2"
         },
         "preset3": {
             "suggested_key": {
-                "default": "Alt+3"
+                "default": "Alt+Shift+3"
             },
             "description": "Apply preset 3"
         },
         "preset4": {
             "suggested_key": {
-                "default": "Alt+4"
+                "default": "Alt+Shift+4"
             },
             "description": "Apply preset 4"
         },
         "preset5": {
             "suggested_key": {
-                "default": "Alt+5"
+                "default": "Alt+Shift+5"
             },
             "description": "Apply preset 5"
         }
