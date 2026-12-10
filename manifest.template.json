@@ -2,6 +2,7 @@
     "manifest_version": 3,
     "name": "Simple Window Resizer",
     "description": "Move and resize the browser window to a preset position with one click",
+    "homepage_url": "https://github.com/soustruh/simple-window-resizer",
     "icons": {
         "48": "icons/icon.svg",
         "96": "icons/icon.svg"
